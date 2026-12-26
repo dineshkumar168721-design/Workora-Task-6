@@ -1,0 +1,21 @@
+-- 20 made-up students. The names are invented and example.com addresses cannot receive email.
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026001', 'Aarav Reddy', 'B.Tech Computer Science', 1, 'aarav.reddy1@example.com', 9.77);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026002', 'Ananya Khan', 'B.Tech Information Technology', 2, 'ananya.khan2@example.com', 9.67);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026003', 'Vihaan Nair', 'BCA', 3, 'vihaan.nair3@example.com', 7.89);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026004', 'Diya Sharma', 'B.Sc Computer Science', 4, 'diya.sharma4@example.com', 7.04);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026005', 'Arjun Das', 'MCA', 1, 'arjun.das5@example.com', 8.96);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026006', 'Isha Patel', 'B.Tech Computer Science', 2, 'isha.patel6@example.com', 6.11);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026007', 'Kabir Rao', 'B.Tech Information Technology', 3, 'kabir.rao7@example.com', 6.21);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026008', 'Meera Singh', 'BCA', 4, 'meera.singh8@example.com', 8.28);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026009', 'Rohan Joshi', 'B.Sc Computer Science', 1, 'rohan.joshi9@example.com', 7.78);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026010', 'Saanvi Gupta', 'MCA', 2, 'saanvi.gupta10@example.com', 9.09);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026011', 'Aditya Iyer', 'B.Tech Computer Science', 3, 'aditya.iyer11@example.com', 7.59);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026012', 'Kavya Mehta', 'B.Tech Information Technology', 4, 'kavya.mehta12@example.com', 8.73);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026013', 'Ishaan Reddy', 'BCA', 1, 'ishaan.reddy13@example.com', 6.79);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026014', 'Riya Khan', 'B.Sc Computer Science', 2, 'riya.khan14@example.com', 9.29);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026015', 'Krishna Nair', 'MCA', 3, 'krishna.nair15@example.com', 6.59);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026016', 'Nisha Sharma', 'B.Tech Computer Science', 4, 'nisha.sharma16@example.com', 9.46);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026017', 'Dev Das', 'B.Tech Information Technology', 1, 'dev.das17@example.com', 6.65);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026018', 'Pooja Patel', 'BCA', 2, 'pooja.patel18@example.com', 6.63);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026019', 'Yash Rao', 'B.Sc Computer Science', 3, 'yash.rao19@example.com', 9.04);
+INSERT INTO students (roll_no, full_name, course, study_year, email, cgpa) VALUES ('WK2026020', 'Tanvi Singh', 'MCA', 4, 'tanvi.singh20@example.com', 9.05);
